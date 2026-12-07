@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="SHYAMRAJI RAJARAM DOBHI JAN SEVA FOUNDATION — Section 8 company committed to public service and social welfare.">
 <meta name="theme-color" content="#123b52">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shyamraji Rajaram Dobhi Jan Seva Foundation">
+<meta property="og:description" content="A Section 8 company working for social welfare, education, health, environment and community development across India.">
+<meta property="og:image" content="https://singh1960.github.io/shyamraji-foundation-website/assets/foundation-community-banner.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://singh1960.github.io/shyamraji-foundation-website/">
 <title>Shyamraji Rajaram Dobhi Jan Seva Foundation</title>
 <style>
 :root{--navy:#123b52;--blue:#1d647b;--teal:#16877b;--gold:#e9b85b;--ink:#20313b;--muted:#60727c;--paper:#f5f8f8;--white:#fff;--line:#dce6e8;--shadow:0 18px 50px rgba(18,59,82,.10)}
@@ -24,9 +30,9 @@ nav a{text-decoration:none;font-size:13px;font-weight:650;color:#435963}
 nav a:hover{color:var(--teal)}
 .lang{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 12px;font-weight:700;color:var(--navy);cursor:pointer}
 .menu{display:none;border:0;background:transparent;font-size:25px;color:var(--navy)}
-.hero{background:radial-gradient(circle at 80% 20%,#267b8790,transparent 30%),linear-gradient(125deg,#102f43 0%,#14556b 60%,#16877b 100%);color:white;overflow:hidden;position:relative}
-.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #ffffff22;border-radius:50%;right:-100px;bottom:-250px;box-shadow:0 0 0 50px #ffffff0a,0 0 0 100px #ffffff08}
-.hero-inner{padding:88px 0 84px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:50px;position:relative;z-index:1}
+.hero{background:linear-gradient(90deg,rgba(8,31,45,.98) 0%,rgba(10,48,62,.91) 42%,rgba(9,51,63,.32) 100%),url('assets/foundation-community-banner.webp') center/cover no-repeat;color:white;overflow:hidden;position:relative}
+.hero:after{content:none}
+.hero-inner{padding:88px 0 84px;display:block;position:relative;z-index:1}.hero-inner>div:first-child{max-width:720px}.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}.hero-meta span{border:1px solid #ffffff55;background:#ffffff16;color:#f5e7c6;padding:8px 13px;border-radius:999px;font-size:12px;font-weight:750;backdrop-filter:blur(6px)}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#f5d48e;text-transform:uppercase;font-size:11px;letter-spacing:.16em;font-weight:800}
 .eyebrow:before{content:"";width:24px;height:2px;background:var(--gold)}
 h1{font-size:clamp(34px,5vw,58px);line-height:1.1;letter-spacing:-.04em;margin:20px 0 18px;max-width:760px}
@@ -72,8 +78,8 @@ footer{padding:28px 0;background:#0c293a;color:#b9cbd1;font-size:12px}
 footer strong{color:white}
 .notice{font-size:12px;color:#82939a;margin-top:14px}
 [lang="hi"]{font-family:system-ui,"Noto Sans Devanagari","Mangal",sans-serif}
-@media(max-width:850px){nav{gap:12px}nav a{font-size:12px}.hero-inner{grid-template-columns:1fr;padding:65px 0}.hero-card{justify-self:start;max-width:100%;display:flex;gap:18px;align-items:center}.hero-card .seal{margin:0;flex:none}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr}}
-@media(max-width:620px){.nav{min-height:68px}.brand{max-width:75%}.brand-name{font-size:11px}.brand-name small{font-size:9px}.menu{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:white;border-bottom:1px solid var(--line);padding:16px 4%;flex-direction:column;align-items:flex-start}nav.open{display:flex}.hero-inner{padding:54px 0}.hero-card{padding:20px}.section{padding:55px 0}.cards,.directors,.documents{grid-template-columns:1fr}.contact{padding:28px}.person{padding:20px}}
+@media(max-width:850px){nav{gap:12px}nav a{font-size:12px}.hero-inner{padding:65px 0}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr}}
+@media(max-width:620px){.nav{min-height:68px}.brand{max-width:75%}.brand-name{font-size:11px}.brand-name small{font-size:9px}.menu{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:white;border-bottom:1px solid var(--line);padding:16px 4%;flex-direction:column;align-items:flex-start}nav.open{display:flex}.hero-inner{padding:54px 0}.hero{background-position:58% center}.hero h1{font-size:clamp(32px,9vw,44px)}.section{padding:55px 0}.cards,.directors,.documents{grid-template-columns:1fr}.contact{padding:28px}.person{padding:20px}}
 </style>
 </head>
 <body>
@@ -107,11 +113,7 @@ footer strong{color:white}
         <a class="btn ghost" href="#contact" data-en="Get in touch" data-hi="संपर्क करें">Get in touch</a>
       </div>
     </div>
-    <div class="hero-card">
-      <div class="seal">SRD</div>
-      <div><strong data-en="Serving people.<br>Strengthening communities." data-hi="जनसेवा।<br>समाज सशक्तिकरण।">Serving people.<br>Strengthening communities.</strong>
-      <span data-en="Transparent • Responsible • Community-focused" data-hi="पारदर्शी • जवाबदेह • समाज-केंद्रित">Transparent • Responsible • Community-focused</span></div>
-    </div>
+    <div class="hero-meta"><span data-en="Section 8 Company" data-hi="सेक्शन 8 कंपनी">Section 8 Company</span><span data-en="NGO Darpan registered" data-hi="NGO दर्पण पंजीकृत">NGO Darpan registered</span><span data-en="Serving communities across India" data-hi="पूरे भारत में जनसेवा का संकल्प">Serving communities across India</span></div>
   </div>
 </section>
 
@@ -135,9 +137,12 @@ footer strong{color:white}
     <h2 data-en="Areas we aspire to support" data-hi="जिन क्षेत्रों में सहयोग का संकल्प">Areas we aspire to support</h2>
     <p class="lead" data-en="Our public-benefit focus is guided by the Foundation's approved objects and the needs of the community." data-hi="हमारे जनहित कार्य Foundation के स्वीकृत उद्देश्यों और समुदाय की आवश्यकताओं के अनुसार संचालित होंगे।">Our public-benefit focus is guided by the Foundation's approved objects and the needs of the community.</p>
     <div class="cards">
-      <article class="card"><div class="icon">▤</div><h3 data-en="Education & awareness" data-hi="शिक्षा एवं जागरूकता">Education & awareness</h3><p data-en="Encouraging access to learning, educational awareness and community knowledge." data-hi="शिक्षा, शैक्षणिक जागरूकता और सामुदायिक ज्ञान को प्रोत्साहित करना।">Encouraging access to learning, educational awareness and community knowledge.</p></article>
-      <article class="card"><div class="icon">♡</div><h3 data-en="Social welfare" data-hi="सामाजिक कल्याण">Social welfare</h3><p data-en="Supporting initiatives that promote dignity, inclusion and the well-being of people." data-hi="सम्मान, समावेशन और लोगों के कल्याण को बढ़ावा देने वाली पहलों का समर्थन।">Supporting initiatives that promote dignity, inclusion and the well-being of people.</p></article>
-      <article class="card"><div class="icon">⌂</div><h3 data-en="Community development" data-hi="सामुदायिक विकास">Community development</h3><p data-en="Working toward stronger communities through cooperation and responsible service." data-hi="सहयोग और जिम्मेदार सेवा के माध्यम से मजबूत समुदायों के निर्माण का प्रयास।">Working toward stronger communities through cooperation and responsible service.</p></article>
+      <article class="card"><div class="icon">▤</div><h3 data-en="Education, literacy & awareness" data-hi="शिक्षा, साक्षरता एवं जागरूकता">Education, literacy & awareness</h3><p data-en="Promoting literacy, learning opportunities, educational programmes and public awareness." data-hi="साक्षरता, सीखने के अवसर, शैक्षणिक कार्यक्रम और जन-जागरूकता को बढ़ावा देना।">Promoting literacy, learning opportunities, educational programmes and public awareness.</p></article>
+      <article class="card"><div class="icon">♡</div><h3 data-en="Health, sanitation & well-being" data-hi="स्वास्थ्य, स्वच्छता एवं कल्याण">Health, sanitation & well-being</h3><p data-en="Supporting awareness and community initiatives related to health, sanitation and quality of life." data-hi="स्वास्थ्य, स्वच्छता और जीवन-स्तर से जुड़े जागरूकता एवं सामुदायिक प्रयासों को सहयोग।">Supporting awareness and community initiatives related to health, sanitation and quality of life.</p></article>
+      <article class="card"><div class="icon">♧</div><h3 data-en="Women & child welfare" data-hi="महिला एवं बाल कल्याण">Women & child welfare</h3><p data-en="Encouraging the welfare, development and empowerment of women and children." data-hi="महिलाओं और बच्चों के कल्याण, विकास और सशक्तिकरण को प्रोत्साहित करना।">Encouraging the welfare, development and empowerment of women and children.</p></article>
+      <article class="card"><div class="icon">◎</div><h3 data-en="Inclusive community support" data-hi="समावेशी सामुदायिक सहयोग">Inclusive community support</h3><p data-en="Working for the welfare of senior citizens, persons with disabilities and economically weaker sections." data-hi="वरिष्ठ नागरिकों, दिव्यांग व्यक्तियों और आर्थिक रूप से कमजोर वर्गों के कल्याण के लिए कार्य करना।">Working for the welfare of senior citizens, persons with disabilities and economically weaker sections.</p></article>
+      <article class="card"><div class="icon">♻</div><h3 data-en="Environment & cleanliness" data-hi="पर्यावरण एवं स्वच्छता">Environment & cleanliness</h3><p data-en="Promoting environmental protection, cleanliness, conservation and sustainable community development." data-hi="पर्यावरण संरक्षण, स्वच्छता, संसाधन संरक्षण और सतत सामुदायिक विकास को बढ़ावा देना।">Promoting environmental protection, cleanliness, conservation and sustainable community development.</p></article>
+      <article class="card"><div class="icon">↗</div><h3 data-en="Skills & community development" data-hi="कौशल एवं सामुदायिक विकास">Skills & community development</h3><p data-en="Encouraging skill development, vocational training, capacity building and community participation." data-hi="कौशल विकास, व्यावसायिक प्रशिक्षण, क्षमता निर्माण और सामुदायिक सहभागिता को प्रोत्साहित करना।">Encouraging skill development, vocational training, capacity building and community participation.</p></article>
     </div>
     <p class="notice" data-en="These are broad introductory themes. Actual activities will be undertaken only within the company's approved objects and applicable law." data-hi="ये परिचयात्मक विषय हैं। वास्तविक गतिविधियाँ कंपनी के स्वीकृत उद्देश्यों और लागू कानून के अंतर्गत ही संचालित होंगी।">These are broad introductory themes. Actual activities will be undertaken only within the company's approved objects and applicable law.</p>
   </div>
@@ -164,12 +169,14 @@ footer strong{color:white}
       <div class="doc"><div><strong>CIN</strong><small>U88900MR2026NPL483116</small></div><span class="tag" data-en="Company" data-hi="कंपनी">Company</span></div>
       <div class="doc"><div><strong data-en="Incorporation date" data-hi="निगमन की तारीख">Incorporation date</strong><small>26 November 2026</small></div><span class="tag" data-en="Company" data-hi="कंपनी">Company</span></div>
       <div class="doc"><div><strong data-en="Section 8 Licence No." data-hi="सेक्शन 8 लाइसेंस संख्या">Section 8 Licence No.</strong><small>195421</small></div><span class="tag" data-en="Licence" data-hi="लाइसेंस">Licence</span></div>
+      <div class="doc"><div><strong data-en="NGO Darpan ID" data-hi="NGO दर्पण आईडी">NGO Darpan ID</strong><small>MH/2026/1286807</small></div><span class="tag" data-en="Registration" data-hi="पंजीकरण">Registration</span></div>
       <div class="doc"><div><strong data-en="Company type" data-hi="कंपनी का प्रकार">Company type</strong><small data-en="Section 8 Company" data-hi="सेक्शन 8 कंपनी">Section 8 Company</small></div><span class="tag" data-en="Non-profit" data-hi="गैर-लाभकारी">Non-profit</span></div>
       <div class="doc"><div><strong data-en="Authorised capital" data-hi="अधिकृत पूंजी">Authorised capital</strong><small>₹1,00,000</small></div><span class="tag" data-en="Capital" data-hi="पूंजी">Capital</span></div>
       <div class="doc"><div><strong data-en="Subscribed capital" data-hi="अभिदत्त पूंजी">Subscribed capital</strong><small>₹10,000</small></div><span class="tag" data-en="Capital" data-hi="पूंजी">Capital</span></div>
       <div class="doc"><div><strong data-en="Registered office" data-hi="पंजीकृत कार्यालय">Registered office</strong><small>PLOT NO. 35, MHADA COLONY, KULGAON, BADLAPUR, THANE, MAHARASHTRA – 421503</small></div><span class="tag" data-en="Address" data-hi="पता">Address</span></div>
     </div>
     <p class="notice" data-en="PAN, TAN, bank details and personal identity documents are intentionally not displayed on this public page." data-hi="PAN, TAN, बैंक विवरण और व्यक्तिगत पहचान दस्तावेज़ इस सार्वजनिक पेज पर जानबूझकर प्रदर्शित नहीं किए गए हैं।">PAN, TAN, bank details and personal identity documents are intentionally not displayed on this public page.</p>
+    <div class="info-panel" style="margin-top:18px"><h3 data-en="Contribution & transparency" data-hi="योगदान एवं पारदर्शिता">Contribution & transparency</h3><p data-en="The Memorandum provides for digital contributions only. No public donation or payment link is currently displayed here. Please do not make cash payments or transfer money to personal accounts." data-hi="MOA के अनुसार योगदान केवल डिजिटल माध्यम से स्वीकार किए जा सकते हैं। फिलहाल यहाँ कोई सार्वजनिक दान या भुगतान लिंक प्रदर्शित नहीं है। कृपया नकद भुगतान न करें और किसी व्यक्तिगत खाते में राशि न भेजें।">The Memorandum provides for digital contributions only. No public donation or payment link is currently displayed here. Please do not make cash payments or transfer money to personal accounts.</p></div>
   </div>
 </section>
 
@@ -178,7 +185,7 @@ footer strong{color:white}
     <div class="contact">
       <div><div class="kicker" style="color:#f5d48e" data-en="Connect with us" data-hi="हमसे जुड़ें">Connect with us</div><h2 data-en="Let’s work for the community." data-hi="आइए, समाज के लिए मिलकर कार्य करें।">Let’s work for the community.</h2><p data-en="For general enquiries, collaboration or information about the Foundation, please contact us." data-hi="सामान्य पूछताछ, सहयोग या Foundation की जानकारी के लिए संपर्क करें।">For general enquiries, collaboration or information about the Foundation, please contact us.</p></div>
       <div class="contact-note"><strong>SHYAMRAJI RAJARAM DOBHI JAN SEVA FOUNDATION</strong>
-        <p style="margin-top:10px"><strong>Email:</strong> <a href="mailto:drgetsetup@gmail.com" style="color:#fff;text-decoration:underline">drgetsetup@gmail.com</a></p>
+        <p style="margin-top:10px"><strong>Email:</strong> <a href="mailto:drgetsetup@gmail.com" style="color:#fff;text-decoration:underline">drgetsetup@gmail.com</a></p><p style="margin-top:14px"><a class="btn primary" href="mailto:drgetsetup@gmail.com" data-en="Send an email" data-hi="ईमेल भेजें">Send an email</a></p>
         <p style="margin-top:10px"><strong data-en="Registered Office:" data-hi="पंजीकृत कार्यालय:">Registered Office:</strong><br>PLOT NO. 35, MHADA COLONY, KULGAON,<br>BADLAPUR, THANE, MAHARASHTRA – 421503</p></div>
     </div>
   </div>
@@ -188,11 +195,12 @@ footer strong{color:white}
 <footer><div class="wrap footer-row"><div><strong>SHYAMRAJI RAJARAM DOBHI JAN SEVA FOUNDATION</strong><br><span data-en="Section 8 Company • India" data-hi="Section 8 Company • भारत">Section 8 Company • India</span></div><div>© <span id="year"></span> <span data-en="All rights reserved." data-hi="सर्वाधिकार सुरक्षित।">All rights reserved.</span></div></div></footer>
 <script>
 const btn=document.getElementById('langBtn'), nav=document.getElementById('nav'), menu=document.getElementById('menuBtn');
-let hindi=false;
-btn.addEventListener('click',()=>{hindi=!hindi;document.documentElement.lang=hindi?'hi':'en';document.querySelectorAll('[data-en]').forEach(el=>{const v=el.getAttribute(hindi?'data-hi':'data-en');if(v!==null)el.innerHTML=v});btn.textContent=hindi?'English':'हिंदी';});
-menu.addEventListener('click',()=>nav.classList.toggle('open'));
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+function setLanguage(lang){const hindi=lang==='hi';document.documentElement.lang=hindi?'hi':'en';document.querySelectorAll('[data-en]').forEach(el=>{const v=el.getAttribute(hindi?'data-hi':'data-en');if(v!==null)el.innerHTML=v});btn.textContent=hindi?'English':'हिंदी';try{localStorage.setItem('srd-foundation-language',lang)}catch(e){}}
+btn.addEventListener('click',()=>{const next=document.documentElement.lang==='hi'?'en':'hi';setLanguage(next)});
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
 document.getElementById('year').textContent=new Date().getFullYear();
+let initial='en';try{initial=localStorage.getItem('srd-foundation-language')||'en'}catch(e){}setLanguage(initial==='hi'?'hi':'en');
 </script>
 </body>
 </html>
