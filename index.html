@@ -35,9 +35,11 @@ nav a{text-decoration:none;font-size:13px;font-weight:650;color:#435963}
 nav a:hover{color:var(--teal)}
 .lang{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 12px;font-weight:700;color:var(--navy);cursor:pointer}
 .menu{display:none;border:0;background:transparent;font-size:25px;color:var(--navy)}
-.hero{background:radial-gradient(ellipse at 82% 18%,rgba(22,135,123,.34),transparent 36%),linear-gradient(115deg,#092c40 0%,#123b52 58%,#1d647b 100%);color:white;overflow:hidden;position:relative}
-.hero:after{content:none}
-.hero-inner{padding:88px 0 84px;display:block;position:relative;z-index:1}.hero-inner>div:first-child{max-width:720px}.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}.hero-meta span{border:1px solid #ffffff55;background:#ffffff16;color:#f5e7c6;padding:8px 13px;border-radius:999px;font-size:12px;font-weight:750;backdrop-filter:blur(6px)}
+.hero{background:#fff;color:white;overflow:hidden;position:relative}
+.hero-banner-wrap{width:100%;max-width:1500px;margin:0 auto;background:#f5f8f8}
+.hero-banner{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;object-position:center}
+.hero-cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:18px 16px 28px;background:#fff}
+.hero-cta .btn.ghost{border-color:#123b52;color:#123b52;background:#fff}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#f5d48e;text-transform:uppercase;font-size:11px;letter-spacing:.16em;font-weight:800}
 .eyebrow:before{content:"";width:24px;height:2px;background:var(--gold)}
 h1{font-size:clamp(34px,5vw,58px);line-height:1.1;letter-spacing:-.04em;margin:20px 0 18px;max-width:760px}
@@ -90,7 +92,7 @@ footer strong{color:white}
 .notice{font-size:12px;color:#82939a;margin-top:14px}
 [lang="hi"]{font-family:system-ui,"Noto Sans Devanagari","Mangal",sans-serif}
 @media(max-width:850px){nav{gap:12px}nav a{font-size:12px}.hero-inner{padding:65px 0}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr}}
-@media(max-width:620px){.nav{min-height:72px}.brand{max-width:78%}.brand-logo{width:54px;height:54px}.brand-name{font-size:11px}.brand-name small{font-size:9px}.menu{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:white;border-bottom:1px solid var(--line);padding:16px 4%;flex-direction:column;align-items:flex-start}nav.open{display:flex}.hero-inner{padding:54px 0}.hero{background-position:58% center}.hero h1{font-size:clamp(32px,9vw,44px)}.section{padding:55px 0}.cards,.directors,.documents{grid-template-columns:1fr}.contact{padding:28px}.person{padding:20px}}
+@media(max-width:620px){.nav{min-height:72px}.brand{max-width:78%}.brand-logo{width:54px;height:54px}.brand-name{font-size:11px}.brand-name small{font-size:9px}.menu{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:white;border-bottom:1px solid var(--line);padding:16px 4%;flex-direction:column;align-items:flex-start}nav.open{display:flex}.hero-banner{width:100%;max-height:none;object-fit:contain}.hero-cta{padding:14px 4% 22px}.section{padding:55px 0}.cards,.directors,.documents{grid-template-columns:1fr}.contact{padding:28px}.person{padding:20px}}
 </style>
 
 <script type="application/ld+json">
@@ -134,17 +136,12 @@ footer strong{color:white}
 
 <main>
 <section class="hero" id="home">
-  <div class="wrap hero-inner">
-    <div>
-      <div class="eyebrow" data-en="Service with purpose" data-hi="उद्देश्यपूर्ण जनसेवा">Service with purpose</div>
-      <h1 data-en="Building a more caring and empowered community." data-hi="एक संवेदनशील और सशक्त समाज का निर्माण।">Building a more caring and empowered community.</h1>
-      <p data-en="A Section 8 company committed to public service, education, social welfare and community development." data-hi="जनसेवा, शिक्षा, सामाजिक कल्याण और सामुदायिक विकास के लिए समर्पित एक Section 8 Company।">A Section 8 company committed to public service, education, social welfare and community development.</p>
-      <div class="actions">
-        <a class="btn primary" href="#about" data-en="Discover our Foundation" data-hi="हमारे Foundation को जानें">Discover our Foundation</a>
-        <a class="btn ghost" href="#contact" data-en="Get in touch" data-hi="संपर्क करें">Get in touch</a>
-      </div>
-    </div>
-    <div class="hero-meta"><span data-en="Section 8 Company" data-hi="सेक्शन 8 कंपनी">Section 8 Company</span><span data-en="NGO Darpan registered" data-hi="NGO दर्पण पंजीकृत">NGO Darpan registered</span><span data-en="Committed to public service" data-hi="जनसेवा के लिए प्रतिबद्ध">Committed to public service</span></div>
+  <div class="hero-banner-wrap">
+    <img class="hero-banner" src="assets/foundation-community-banner.webp" alt="SHYAMRAJI RAJARAM DOBHI JAN SEVA FOUNDATION — शिक्षा, स्वास्थ्य, सेवा और सशक्त समाज">
+  </div>
+  <div class="hero-cta">
+    <a class="btn primary" href="#about" data-en="Discover our Foundation" data-hi="हमारे Foundation को जानें">Discover our Foundation</a>
+    <a class="btn ghost" href="#contact" data-en="Get in touch" data-hi="संपर्क करें">Get in touch</a>
   </div>
 </section>
 
