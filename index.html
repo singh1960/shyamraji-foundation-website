@@ -121,8 +121,8 @@ footer strong{color:white}
       <img class="brand-logo" src="assets/logo-approved-128.webp" alt="SHYAMRAJI RAJARAM DOBHI JAN SEVA FOUNDATION emblem" width="128" height="128">
       <div class="brand-name">SHYAMRAJI RAJARAM DOBHI<br>JAN SEVA FOUNDATION<small>SECTION 8 COMPANY</small></div>
     </a>
-    <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
-    <nav id="nav">
+    <button class="menu" id="menuBtn" type="button" aria-label="Open menu" aria-controls="nav" aria-expanded="false">☰</button>
+    <nav id="nav" aria-label="Primary navigation">
       <a href="#about" data-en="About" data-hi="परिचय">About</a>
       <a href="#focus" data-en="Our Focus" data-hi="हमारा उद्देश्य">Our Focus</a>
       <a href="#activities" data-en="Activities" data-hi="गतिविधियाँ">Activities</a>
@@ -253,8 +253,9 @@ footer strong{color:white}
 const btn=document.getElementById('langBtn'), nav=document.getElementById('nav'), menu=document.getElementById('menuBtn');
 function setLanguage(lang){const hindi=lang==='hi';document.documentElement.lang=hindi?'hi':'en';document.querySelectorAll('[data-en]').forEach(el=>{const v=el.getAttribute(hindi?'data-hi':'data-en');if(v!==null)el.innerHTML=v});btn.textContent=hindi?'English':'हिंदी';try{localStorage.setItem('srd-foundation-language',lang)}catch(e){}}
 btn.addEventListener('click',()=>{const next=document.documentElement.lang==='hi'?'en':'hi';setLanguage(next)});
-menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close menu':'Open menu')});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open menu')}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open menu')}});
 document.getElementById('year').textContent=new Date().getFullYear();
 let initial='en';try{initial=localStorage.getItem('srd-foundation-language')||'en'}catch(e){}setLanguage(initial==='hi'?'hi':'en');
 </script>
